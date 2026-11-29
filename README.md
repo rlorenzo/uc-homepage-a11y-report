@@ -1,10 +1,10 @@
 # UC Web Accessibility Report
 
 A monthly automated accessibility report covering 183 University of California
-web properties — campus homepages, admissions sites, schools and colleges, and
-key student services (libraries, IT, disability offices, registrars, financial
-aid, student health, and housing) across all 10 UC campuses and the Office of
-the President. Inspired by the
+web properties across all 10 UC campuses and the Office of the President:
+campus homepages, admissions sites, schools and colleges, and key student
+services (libraries, IT, disability offices, registrars, financial aid,
+student health, and housing). Inspired by the
 [WebAIM Million](https://webaim.org/projects/million/) project.
 
 **Live report:** [https://rlorenzo.github.io/uc-homepage-a11y-report/](https://rlorenzo.github.io/uc-homepage-a11y-report/)
@@ -18,23 +18,23 @@ to GitHub Pages so that month-over-month trends are visible at a glance.
 
 Violations are bucketed into two groups:
 
-- **Required** — WCAG 2.0 and 2.1 Level A & AA rules. The baseline under ADA
+- **Required**: WCAG 2.0 and 2.1 Level A & AA rules. The baseline under ADA
   Title II and Section 508.
-- **Reach** — WCAG 2.1 AAA and all of WCAG 2.2. Tracked separately as
+- **Reach**: WCAG 2.1 AAA and all of WCAG 2.2. Tracked separately as
   aspirational goals, not yet legally required in the US.
 
 ## Sites scanned
 
 The report covers 183 UC web properties:
 
-- **11 campus homepages** — one per UC campus and the Office of the President.
-- **10 admissions sites** — one per campus. UCOP has no admissions page;
+- **11 campus homepages**: one per UC campus and the Office of the President.
+- **10 admissions sites**: one per campus. UCOP has no admissions page;
   UCSF uses its Graduate Division admissions page.
-- **91 schools, colleges, and graduate divisions** — grouped by discipline
+- **91 schools, colleges, and graduate divisions**, grouped by discipline
   (business, engineering, law, medicine & health, humanities & arts,
   social sciences, natural sciences, education, environment & design,
   information & journalism).
-- **71 student services sites** — libraries, IT departments, disability
+- **71 student services sites**: libraries, IT departments, disability
   offices, registrars, financial aid, student health centers, and student
   housing, one per campus for each category. The IT category also includes
   UCOP.
@@ -53,7 +53,7 @@ npx playwright install chromium
 node scan/run.mjs
 ```
 
-A full scan takes 10 to 12 minutes on a fast connection. Results are written
+A full scan takes 10 to 15 minutes on a fast connection. Results are written
 to `data/runs/YYYY-MM/<slug>.json` (one file per site, full axe output) and
 appended to `data/history.json` (compact per-month summaries that the report
 site reads).
@@ -100,10 +100,9 @@ node scan/run.mjs --type=homepage
 node scan/run.mjs --type=admissions --campus=berkeley,ucla
 ```
 
-`--type` accepts `homepage`, `admissions`, `school`, `division`, `library`,
-`it`, `disability`, `registrar`, `financial-aid`, `health`, or `housing` —
-these match the raw `type` field in `scan/sites.json`, not the plural chip
-labels in the report UI. All three flags accept comma-separated lists.
+`--type` values match the raw `type` field in `scan/sites.json` (see the table
+below), not the plural chip labels in the report UI. All three flags accept
+comma-separated lists.
 
 Filtered runs write into the same `data/runs/YYYY-MM/` folder and replace
 only the matching rows in `history.json` — other rows for that month are
@@ -128,16 +127,21 @@ No code changes required — new entries are picked up on the next scan.
 
 The GitHub Actions workflow (`.github/workflows/monthly-scan.yml`) is triggered
 by a cron schedule (`0 14 1 * *`, 14:00 UTC on the 1st) and also supports
-manual dispatch via `workflow_dispatch`. It:
+manual dispatch via `workflow_dispatch`. It has two jobs. The `scan` job runs
+third-party code with a read-only token:
 
-1. Checks out `main` at runtime (not the trigger SHA — protects against
-   stale reruns).
-2. Installs Node.js 24, npm dependencies, and Chromium.
+1. Checks out `main` at runtime, not the trigger SHA, to avoid stale reruns.
+2. Installs Node.js 24, npm dependencies, Chromium, and Google Chrome (the
+   headed fallback for sites that block headless browsers).
 3. Runs `node scan/run.mjs` to scan all sites.
-4. Commits any new data under `data/` with the message "Monthly scan YYYY-MM",
-   rebasing onto `origin/main` first to handle concurrent pushes.
-5. Deploys the `site/` directory — with `data/history.json` copied into
-   `site/data/` — to GitHub Pages.
+4. Uploads the changed files under `data/` as an artifact.
+
+The `publish` job holds the write permissions and runs no scan code:
+
+1. Commits the artifact's files to `main` with the message "Monthly scan
+   YYYY-MM", rebasing onto `origin/main` first to handle concurrent pushes.
+2. Builds the `site/` directory, with `data/history.json` copied into
+   `site/data/`, and deploys it to GitHub Pages.
 
 If the workflow is manually re-triggered for a month that has already been
 scanned, the existing rows for that (month, site) pair are replaced rather
@@ -158,10 +162,15 @@ prints a per-site diff. It does not write to `data/`.
 
 ## Limitations
 
-Automated accessibility scanning with axe-core typically detects only 30 to 40
-percent of real accessibility issues. This report provides a useful lower
+Automated accessibility scanning with axe-core typically detects only a portion of
+real accessibility issues. This report provides a useful lower
 bound, but it is not a substitute for manual testing, assistive technology
 evaluation, or testing with users who have disabilities.
+
+## Contributing and contact
+
+Report problems or request a site change in
+[GitHub Issues](https://github.com/rlorenzo/uc-homepage-a11y-report/issues).
 
 ## License
 
