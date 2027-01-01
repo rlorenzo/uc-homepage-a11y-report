@@ -1,0 +1,3295 @@
+{
+  "month": "2027-01",
+  "scanned_at": "2027-01-01T21:10:51.334Z",
+  "axe_version": "4.13.0",
+  "site": "uci-library",
+  "name": "UC Irvine Libraries",
+  "campus": "uci",
+  "type": "library",
+  "category": "library",
+  "url": "https://www.lib.uci.edu",
+  "render_mode": "headless",
+  "element_count": 743,
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#00639e",
+                "bgColor": "#ffc107",
+                "contrastRatio": 3.92,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<p class=\"text-bg-warning p-2\"><strong>Our new website is here! Visit the </strong><a style=\"color:#00639e;\" href=\"/news/libraries-website-upgrade-now-live\"><strong>Website Upgrade Project page</strong></a><strong> to learn more and leave feedback.</strong></p>",
+                  "target": [
+                    ".text-bg-warning"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.92 (foreground color: #00639e, background color: #ffc107, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<strong>Website Upgrade Project page</strong>",
+          "target": [
+            "a > strong"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.92 (foreground color: #00639e, background color: #ffc107, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "description": "Ensure ARIA attributes are not prohibited for an element's role",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/aria-prohibited-attr?application=playwright",
+      "nodes": [
+        {
+          "any": [],
+          "all": [],
+          "none": [
+            {
+              "id": "aria-prohibited-attr",
+              "data": {
+                "role": null,
+                "nodeName": "div",
+                "messageKey": "noRoleSingular",
+                "prohibited": [
+                  "aria-label"
+                ]
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "aria-label attribute is not well supported on a div with no valid role attribute."
+            }
+          ],
+          "impact": "serious",
+          "html": "<div class=\"offcanvas offcanvas-start\" tabindex=\"-1\" id=\"mega-menu\" aria-label=\"Main menu\">",
+          "target": [
+            "#mega-menu"
+          ],
+          "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on a div with no valid role attribute."
+        }
+      ]
+    },
+    {
+      "id": "color-contrast-enhanced",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aaa",
+        "wcag146",
+        "ACT"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AAA enhanced contrast ratio thresholds",
+      "help": "Elements must meet enhanced color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast-enhanced?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "42.0pt (56px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<h2 class=\"display-4 text-uci-royal-blue\">Quick Access</h2>",
+          "target": [
+            ".stacked-blocks-wrapper > .row > .col-xl-10.mx-auto > .display-4.text-uci-royal-blue"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "18.0pt (24px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/get-help/ask-librarian\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Ask a Librarian</a>",
+          "target": [
+            ".stacked-block-title.link-uci-light[href$=\"ask-librarian\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "18.0pt (24px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/find-study-space\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Reserve a Study Space</a>",
+          "target": [
+            ".g-col-sm-6.top-block.justify-content-between:nth-child(2) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/research-learning/explore-collections/suggest-title-for-purchase\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Suggest a Title for Purchase</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(3) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/locations-hours/special-collections\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Special Collections &amp; Archives</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(4) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/borrowing-materials/get-library-card\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Get a Library Card</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(5) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/locations-hours/grunigen-medical-library\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">GML</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(6) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/printing-scanning\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Printing &amp; Scanning</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(7) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/interlibrary-loan\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Interlibrary Loan</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(8) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://uci.libanswers.com\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">FAQs</a>",
+          "target": [
+            ".stacked-block-title.link-uci-light[href$=\"uci.libanswers.com\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<header role=\"banner\" data-component-id=\"uci_libraries:header\" class=\"py-2 mega-header d-flex align-items-center mega-header--front\">",
+                  "target": [
+                    "header"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span class=\"d-none d-xl-inline\">My Account</span>",
+          "target": [
+            ".d-xl-inline"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<input class=\"header-search-button button js-form-submit form-submit btn btn-primary\" aria-label=\"Search\" data-drupal-selector=\"edit-submit\" type=\"submit\" id=\"edit-submit\" value=\"\">",
+                  "target": [
+                    "#edit-submit"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<input class=\"header-search-button button js-form-submit form-submit btn btn-primary\" aria-label=\"Search\" data-drupal-selector=\"edit-submit\" type=\"submit\" id=\"edit-submit\" value=\"\">",
+          "target": [
+            "#edit-submit"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<input id=\"hero-search-input\" class=\"form-control js-search-input search-box\" type=\"text\" name=\"q\" placeholder=\"Search our catalog for books and more\" autocomplete=\"off\">",
+                  "target": [
+                    "#hero-search-input"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<input id=\"hero-search-input\" class=\"form-control js-search-input search-box\" type=\"text\" name=\"q\" placeholder=\"Search our catalog for books and more\" autocomplete=\"off\">",
+          "target": [
+            "#hero-search-input"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "42.0pt (56px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<h2 class=\"display-4 text-uci-royal-blue\">Quick Access</h2>",
+          "target": [
+            ".stacked-blocks-wrapper > .row > .col-xl-10.mx-auto > .display-4.text-uci-royal-blue"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "18.0pt (24px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/get-help/ask-librarian\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Ask a Librarian</a>",
+          "target": [
+            ".stacked-block-title.link-uci-light[href$=\"ask-librarian\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "18.0pt (24px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/find-study-space\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Reserve a Study Space</a>",
+          "target": [
+            ".g-col-sm-6.top-block.justify-content-between:nth-child(2) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/research-learning/explore-collections/suggest-title-for-purchase\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Suggest a Title for Purchase</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(3) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/locations-hours/special-collections\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Special Collections &amp; Archives</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(4) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/borrowing-materials/get-library-card\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Get a Library Card</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(5) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/locations-hours/grunigen-medical-library\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">GML</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(6) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/printing-scanning\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Printing &amp; Scanning</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(7) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/interlibrary-loan\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Interlibrary Loan</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(8) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "15.0pt (20px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://uci.libanswers.com\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">FAQs</a>",
+          "target": [
+            ".stacked-block-title.link-uci-light[href$=\"uci.libanswers.com\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p class=\"card__badge\">Event</p>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(1) > .card-body > .card__badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "21.0pt (28px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span class=\"d-block card-title\">\n            Walter Stahr Book Talk\n          </span>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(1) > .card-body > .card-title.d-block"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--location\">\n                <i class=\"bi bi-geo-alt-fill\" aria-hidden=\"true\"></i>\n                HOLDEN ROOM, LANGSON LIBRARY\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(1) > .card-body > .card-text > .card-event-badge--location.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--date\">\n                <i class=\"bi bi-calendar-fill\" aria-hidden=\"true\"></i>\n                Thursday, January 14, 2027\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(1) > .card-body > .card-text > .card-event-badge--date.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--time\">\n                <i class=\"bi bi-clock-fill\" aria-hidden=\"true\"></i>\n                2:00 p.m. – 3:00 p.m.\n              </div>",
+          "target": [
+            ".card-event-badge--time"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p class=\"card__badge\">Exhibit</p>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(2) > .card-body > .card__badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "21.0pt (28px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span class=\"d-block card-title\">\n            Crystal Cove and the California Dream\n          </span>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(2) > .card-body > .card-title.d-block"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--location\">\n                <i class=\"bi bi-geo-alt-fill\" aria-hidden=\"true\"></i>\n                LOBBY, LANGSON LIBRARY\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(2) > .card-body > .card-text > .card-event-badge--location.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--date\">\n                <i class=\"bi bi-calendar-fill\" aria-hidden=\"true\"></i>\n                November 2026 – March 2027\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(2) > .card-body > .card-text > .card-event-badge--date.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p class=\"card__badge\">Event</p>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(3) > .card-body > .card__badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "21.0pt (28px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span class=\"d-block card-title\">\n            Python Workshop\n          </span>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(3) > .card-body > .card-title.d-block"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--location\">\n                <i class=\"bi bi-geo-alt-fill\" aria-hidden=\"true\"></i>\n                ONLINE\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(3) > .card-body > .card-text > .card-event-badge--location.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--date\">\n                <i class=\"bi bi-calendar-fill\" aria-hidden=\"true\"></i>\n                January 12, 2027 – March 28, 2027\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(3) > .card-body > .card-text > .card-event-badge--date.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p class=\"card__badge\">Exhibit</p>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(4) > .card-body > .card__badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "21.0pt (28px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span class=\"d-block card-title\">\n            Digital Dystopia\n          </span>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(4) > .card-body > .card-title.d-block"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--location\">\n                <i class=\"bi bi-geo-alt-fill\" aria-hidden=\"true\"></i>\n                2ND FLOOR, SCIENCE LIBRARY\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(4) > .card-body > .card-text > .card-event-badge--location.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--date\">\n                <i class=\"bi bi-calendar-fill\" aria-hidden=\"true\"></i>\n                August 2026 – January 2027\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(4) > .card-body > .card-text > .card-event-badge--date.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section aria-label=\"Back to top\" class=\"back-to-top\">",
+                  "target": [
+                    ".back-to-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"#page-top\" class=\"link-dark link-underline-opacity-0 link-underline-opacity-100-hover\">",
+          "target": [
+            ".link-dark"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"footer-top d-flex pt-lg-5 pt-3 pb-3 position-relative\">",
+                  "target": [
+                    ".footer-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/contact-us\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\" data-drupal-link-system-path=\"node/77\">Contact Us</a>",
+          "target": [
+            "a[href$=\"contact-us\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"footer-top d-flex pt-lg-5 pt-3 pb-3 position-relative\">",
+                  "target": [
+                    ".footer-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/employment\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\" data-drupal-link-system-path=\"node/157\">Employment</a>",
+          "target": [
+            ".text-uppercase[href$=\"employment\"][data-drupal-link-system-path=\"node/157\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"footer-top d-flex pt-lg-5 pt-3 pb-3 position-relative\">",
+                  "target": [
+                    ".footer-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/accessibility\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\" data-drupal-link-system-path=\"node/50\">Accessibility</a>",
+          "target": [
+            "a[href$=\"accessibility\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"footer-top d-flex pt-lg-5 pt-3 pb-3 position-relative\">",
+                  "target": [
+                    ".footer-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/antswers-ai-chatbot\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\" data-drupal-link-system-path=\"node/129\">Ask our AI chatbot</a>",
+          "target": [
+            "a[href$=\"antswers-ai-chatbot\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"footer-top d-flex pt-lg-5 pt-3 pb-3 position-relative\">",
+                  "target": [
+                    ".footer-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/sitemap\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\" data-drupal-link-system-path=\"sitemap\">Site Map</a>",
+          "target": [
+            "a[href$=\"sitemap\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"footer-top d-flex pt-lg-5 pt-3 pb-3 position-relative\">",
+                  "target": [
+                    ".footer-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://give.lib.uci.edu/uci-libraries-special-events-mail\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\">Get our newsletter</a>",
+          "target": [
+            "li:nth-child(6) > .text-uppercase.uci-ls-4.uci-fvc-asc"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"footer-top d-flex pt-lg-5 pt-3 pb-3 position-relative\">",
+                  "target": [
+                    ".footer-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://instagram.com/ucilibraries/\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\">Instagram</a>",
+          "target": [
+            "li:nth-child(7) > .text-uppercase.uci-ls-4.uci-fvc-asc"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"footer-top d-flex pt-lg-5 pt-3 pb-3 position-relative\">",
+                  "target": [
+                    ".footer-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://www.linkedin.com/company/ucilibraries/\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\">LinkedIn</a>",
+          "target": [
+            "li:nth-child(8) > .text-uppercase.uci-ls-4.uci-fvc-asc"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"footer-top d-flex pt-lg-5 pt-3 pb-3 position-relative\">",
+                  "target": [
+                    ".footer-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://www.youtube.com/user/UCIrvineLibraries\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\">Youtube</a>",
+          "target": [
+            "li:nth-child(9) > .text-uppercase.uci-ls-4.uci-fvc-asc"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"footer-top d-flex pt-lg-5 pt-3 pb-3 position-relative\">",
+                  "target": [
+                    ".footer-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://vimeo.com/user74696498\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\">Vimeo</a>",
+          "target": [
+            "a[href=\"https://vimeo.com/user74696498\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        }
+      ]
+    }
+  ],
+  "mobile_violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fgColor": "#00639e",
+                "bgColor": "#ffc107",
+                "contrastRatio": 3.92,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": null,
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<p class=\"text-bg-warning p-2\"><strong>Our new website is here! Visit the </strong><a style=\"color:#00639e;\" href=\"/news/libraries-website-upgrade-now-live\"><strong>Website Upgrade Project page</strong></a><strong> to learn more and leave feedback.</strong></p>",
+                  "target": [
+                    ".text-bg-warning"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element has insufficient color contrast of 3.92 (foreground color: #00639e, background color: #ffc107, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<strong>Website Upgrade Project page</strong>",
+          "target": [
+            "a > strong"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.92 (foreground color: #00639e, background color: #ffc107, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    },
+    {
+      "id": "target-size",
+      "impact": "serious",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag22aa",
+        "wcag258"
+      ],
+      "description": "Ensure touch targets have sufficient size and space",
+      "help": "All touch targets must be 24px large, or leave sufficient space",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/target-size?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "target-size",
+              "data": {
+                "minSize": 24,
+                "width": 133.6,
+                "height": 14
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Target has insufficient size (133.6px by 14px, should be at least 24px by 24px)"
+            },
+            {
+              "id": "target-offset",
+              "data": {
+                "closestOffset": 22,
+                "minOffset": 24
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"/about-us/policies/privacy-statement\" class=\"footer-menu-link link-underline-uci-yellow link-underline-opacity-0 link-underline-opacity-100-hover uci-ls-3\">Policies &amp; Terms of Use</a>",
+                  "target": [
+                    ".list-inline-item:nth-child(3) > .uci-ls-3.footer-menu-link.link-underline-uci-yellow"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 22px instead of at least 24px."
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://uci.edu/\" class=\"footer-menu-link link-underline-uci-yellow link-underline-opacity-0 link-underline-opacity-100-hover uci-ls-3\">UC Irvine Homepage</a>",
+          "target": [
+            ".list-inline.fs-8.mb-0 > .list-inline-item:nth-child(1) > a[href$=\"uci.edu/\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Target has insufficient size (133.6px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 22px instead of at least 24px."
+        },
+        {
+          "any": [
+            {
+              "id": "target-size",
+              "data": {
+                "minSize": 24,
+                "width": 124.8,
+                "height": 14
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Target has insufficient size (124.8px by 14px, should be at least 24px by 24px)"
+            },
+            {
+              "id": "target-offset",
+              "data": {
+                "closestOffset": 22,
+                "minOffset": 24
+              },
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"/about-us/policies/privacy-statement\" class=\"footer-menu-link link-underline-uci-yellow link-underline-opacity-0 link-underline-opacity-100-hover uci-ls-3\">Policies &amp; Terms of Use</a>",
+                  "target": [
+                    ".list-inline-item:nth-child(3) > .uci-ls-3.footer-menu-link.link-underline-uci-yellow"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 22px instead of at least 24px."
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://directory.uci.edu\" class=\"footer-menu-link link-underline-uci-yellow link-underline-opacity-0 link-underline-opacity-100-hover uci-ls-3\">UC Irvine Directory</a>",
+          "target": [
+            "a[href$=\"directory.uci.edu\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Target has insufficient size (124.8px by 14px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 22px instead of at least 24px."
+        }
+      ]
+    }
+  ],
+  "mobile_incomplete": [
+    {
+      "id": "color-contrast-enhanced",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aaa",
+        "wcag146",
+        "ACT"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AAA enhanced contrast ratio thresholds",
+      "help": "Elements must meet enhanced color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast-enhanced?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "25.3pt (33.725px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<h2 class=\"display-4 text-uci-royal-blue\">Quick Access</h2>",
+          "target": [
+            ".stacked-blocks-wrapper > .row > .col-xl-10.mx-auto > .display-4.text-uci-royal-blue"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/get-help/ask-librarian\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Ask a Librarian</a>",
+          "target": [
+            ".stacked-block-title.link-uci-light[href$=\"ask-librarian\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/find-study-space\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Reserve a Study Space</a>",
+          "target": [
+            ".g-col-sm-6.top-block.justify-content-between:nth-child(2) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/research-learning/explore-collections/suggest-title-for-purchase\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Suggest a Title for Purchase</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(3) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/locations-hours/special-collections\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Special Collections &amp; Archives</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(4) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/borrowing-materials/get-library-card\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Get a Library Card</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(5) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/locations-hours/grunigen-medical-library\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">GML</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(6) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/printing-scanning\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Printing &amp; Scanning</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(7) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/interlibrary-loan\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Interlibrary Loan</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(8) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast-enhanced",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "7:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://uci.libanswers.com\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">FAQs</a>",
+          "target": [
+            ".stacked-block-title.link-uci-light[href$=\"uci.libanswers.com\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgImage",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<input id=\"hero-search-input\" class=\"form-control js-search-input search-box\" type=\"text\" name=\"q\" placeholder=\"Search our catalog for books and more\" autocomplete=\"off\">",
+                  "target": [
+                    "#hero-search-input"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background image"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<input id=\"hero-search-input\" class=\"form-control js-search-input search-box\" type=\"text\" name=\"q\" placeholder=\"Search our catalog for books and more\" autocomplete=\"off\">",
+          "target": [
+            "#hero-search-input"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<div class=\"hero-search-content\">",
+                  "target": [
+                    ".hero-search-content"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://uci.primo.exlibrisgroup.com/discovery/search?vid=01CDL_IRV_INST:UCI&sortby=rank&mode=advanced\" class=\"link-uci-grey-3 link-offset-3 fw-medium text-capitalize link-underline-opacity-0 link-underline-opacity-100-hover link-offset-2-hover\">",
+          "target": [
+            ".link-uci-grey-3"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "25.3pt (33.725px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "3:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<h2 class=\"display-4 text-uci-royal-blue\">Quick Access</h2>",
+          "target": [
+            ".stacked-blocks-wrapper > .row > .col-xl-10.mx-auto > .display-4.text-uci-royal-blue"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/get-help/ask-librarian\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Ask a Librarian</a>",
+          "target": [
+            ".stacked-block-title.link-uci-light[href$=\"ask-librarian\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/find-study-space\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Reserve a Study Space</a>",
+          "target": [
+            ".g-col-sm-6.top-block.justify-content-between:nth-child(2) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/research-learning/explore-collections/suggest-title-for-purchase\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Suggest a Title for Purchase</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(3) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/locations-hours/special-collections\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Special Collections &amp; Archives</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(4) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/borrowing-materials/get-library-card\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Get a Library Card</a>",
+          "target": [
+            ".g-col-sm-4.mid-block.bubble-bg:nth-child(5) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/locations-hours/grunigen-medical-library\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">GML</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(6) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/printing-scanning\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Printing &amp; Scanning</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(7) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/find-use-borrow/interlibrary-loan\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">Interlibrary Loan</a>",
+          "target": [
+            ".g-col-sm-3.bottom-block.stacked-block:nth-child(8) > .flex-fill.px-1.text-center > .stacked-block-title.link-uci-light.fw-medium"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "pseudoContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section data-component-id=\"uci_libraries:stacked-blocks\" class=\"stacked-blocks-wrapper stacked-blocks-wrapper--bg\">",
+                  "target": [
+                    ".stacked-blocks-wrapper"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a pseudo element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://uci.libanswers.com\" class=\"stacked-block-title stretched-link link-uci-light link-underline-opacity-0 link-underline-opacity-100-hover fw-medium\">FAQs</a>",
+          "target": [
+            ".stacked-block-title.link-uci-light[href$=\"uci.libanswers.com\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p class=\"card__badge\">Event</p>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(1) > .card-body > .card__badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "17.3pt (23.05px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span class=\"d-block card-title\">\n            Walter Stahr Book Talk\n          </span>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(1) > .card-body > .card-title.d-block"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "bold",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--location\">\n                <i class=\"bi bi-geo-alt-fill\" aria-hidden=\"true\"></i>\n                HOLDEN ROOM, LANGSON LIBRARY\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(1) > .card-body > .card-text > .card-event-badge--location.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--date\">\n                <i class=\"bi bi-calendar-fill\" aria-hidden=\"true\"></i>\n                Thursday, January 14, 2027\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(1) > .card-body > .card-text > .card-event-badge--date.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--time\">\n                <i class=\"bi bi-clock-fill\" aria-hidden=\"true\"></i>\n                2:00 p.m. – 3:00 p.m.\n              </div>",
+          "target": [
+            ".card-event-badge--time"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p class=\"card__badge\">Exhibit</p>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(2) > .card-body > .card__badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "17.3pt (23.05px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span class=\"d-block card-title\">\n            Crystal Cove and the California Dream\n          </span>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(2) > .card-body > .card-title.d-block"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "bold",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--location\">\n                <i class=\"bi bi-geo-alt-fill\" aria-hidden=\"true\"></i>\n                LOBBY, LANGSON LIBRARY\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(2) > .card-body > .card-text > .card-event-badge--location.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--date\">\n                <i class=\"bi bi-calendar-fill\" aria-hidden=\"true\"></i>\n                November 2026 – March 2027\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(2) > .card-body > .card-text > .card-event-badge--date.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p class=\"card__badge\">Event</p>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(3) > .card-body > .card__badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "17.3pt (23.05px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span class=\"d-block card-title\">\n            Python Workshop\n          </span>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(3) > .card-body > .card-title.d-block"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "bold",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--location\">\n                <i class=\"bi bi-geo-alt-fill\" aria-hidden=\"true\"></i>\n                ONLINE\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(3) > .card-body > .card-text > .card-event-badge--location.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--date\">\n                <i class=\"bi bi-calendar-fill\" aria-hidden=\"true\"></i>\n                January 12, 2027 – March 28, 2027\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(3) > .card-body > .card-text > .card-event-badge--date.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<p class=\"card__badge\">Exhibit</p>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(4) > .card-body > .card__badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "17.3pt (23.05px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<span class=\"d-block card-title\">\n            Digital Dystopia\n          </span>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(4) > .card-body > .card-title.d-block"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "bold",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--location\">\n                <i class=\"bi bi-geo-alt-fill\" aria-hidden=\"true\"></i>\n                2ND FLOOR, SCIENCE LIBRARY\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(4) > .card-body > .card-text > .card-event-badge--location.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"card-event-badge card-event-badge--date\">\n                <i class=\"bi bi-calendar-fill\" aria-hidden=\"true\"></i>\n                August 2026 – January 2027\n              </div>",
+          "target": [
+            ".event-card.text-bg-primary.card:nth-child(4) > .card-body > .card-text > .card-event-badge--date.card-event-badge"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<section aria-label=\"Back to top\" class=\"back-to-top\">",
+                  "target": [
+                    ".back-to-top"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"#page-top\" class=\"link-dark link-underline-opacity-0 link-underline-opacity-100-hover\">",
+          "target": [
+            ".link-dark"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<footer role=\"contentinfo\" data-component-id=\"uci_libraries:footer\" class=\"footer\" aria-label=\"Footer\">",
+                  "target": [
+                    "footer"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/contact-us\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\" data-drupal-link-system-path=\"node/77\">Contact Us</a>",
+          "target": [
+            "a[href$=\"contact-us\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<footer role=\"contentinfo\" data-component-id=\"uci_libraries:footer\" class=\"footer\" aria-label=\"Footer\">",
+                  "target": [
+                    "footer"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/employment\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\" data-drupal-link-system-path=\"node/157\">Employment</a>",
+          "target": [
+            ".text-uppercase[href$=\"employment\"][data-drupal-link-system-path=\"node/157\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<footer role=\"contentinfo\" data-component-id=\"uci_libraries:footer\" class=\"footer\" aria-label=\"Footer\">",
+                  "target": [
+                    "footer"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/accessibility\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\" data-drupal-link-system-path=\"node/50\">Accessibility</a>",
+          "target": [
+            "a[href$=\"accessibility\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<footer role=\"contentinfo\" data-component-id=\"uci_libraries:footer\" class=\"footer\" aria-label=\"Footer\">",
+                  "target": [
+                    "footer"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/antswers-ai-chatbot\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\" data-drupal-link-system-path=\"node/129\">Ask our AI chatbot</a>",
+          "target": [
+            "a[href$=\"antswers-ai-chatbot\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<footer role=\"contentinfo\" data-component-id=\"uci_libraries:footer\" class=\"footer\" aria-label=\"Footer\">",
+                  "target": [
+                    "footer"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"/sitemap\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\" data-drupal-link-system-path=\"sitemap\">Site Map</a>",
+          "target": [
+            "a[href$=\"sitemap\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<footer role=\"contentinfo\" data-component-id=\"uci_libraries:footer\" class=\"footer\" aria-label=\"Footer\">",
+                  "target": [
+                    "footer"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://give.lib.uci.edu/uci-libraries-special-events-mail\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\">Get our newsletter</a>",
+          "target": [
+            "li:nth-child(6) > .text-uppercase.uci-ls-4.uci-fvc-asc"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<footer role=\"contentinfo\" data-component-id=\"uci_libraries:footer\" class=\"footer\" aria-label=\"Footer\">",
+                  "target": [
+                    "footer"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://instagram.com/ucilibraries/\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\">Instagram</a>",
+          "target": [
+            "li:nth-child(7) > .text-uppercase.uci-ls-4.uci-fvc-asc"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<footer role=\"contentinfo\" data-component-id=\"uci_libraries:footer\" class=\"footer\" aria-label=\"Footer\">",
+                  "target": [
+                    "footer"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://www.linkedin.com/company/ucilibraries/\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\">LinkedIn</a>",
+          "target": [
+            "li:nth-child(8) > .text-uppercase.uci-ls-4.uci-fvc-asc"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<footer role=\"contentinfo\" data-component-id=\"uci_libraries:footer\" class=\"footer\" aria-label=\"Footer\">",
+                  "target": [
+                    "footer"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://www.youtube.com/user/UCIrvineLibraries\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\">Youtube</a>",
+          "target": [
+            "li:nth-child(9) > .text-uppercase.uci-ls-4.uci-fvc-asc"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgGradient",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<footer role=\"contentinfo\" data-component-id=\"uci_libraries:footer\" class=\"footer\" aria-label=\"Footer\">",
+                  "target": [
+                    "footer"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined due to a background gradient"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://vimeo.com/user74696498\" class=\"footer-menu-link fs-7 link-underline-uci-yellow link-offset-3 text-uppercase uci-ls-4 uci-fvc-asc\">Vimeo</a>",
+          "target": [
+            "a[href=\"https://vimeo.com/user74696498\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+        }
+      ]
+    }
+  ]
+}
